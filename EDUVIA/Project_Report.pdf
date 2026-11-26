@@ -1,0 +1,100 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 8 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Length 2344 >>
+stream
+q 0.078 0.169 0.29 rg 0 666 612 126 re f Q
+q 0.145 0.388 0.922 rg 0 658 612 8 re f Q
+BT /F2 27 Tf 1 1 1 rg 1 0 0 1 48 746 Tm (EDUVIA) Tj ET
+BT /F1 12 Tf 0.82 0.88 0.97 rg 1 0 0 1 48 718 Tm (Project report | Student Learning Hub) Tj ET
+BT /F2 13 Tf 0.078 0.169 0.29 rg 1 0 0 1 48 625 Tm (Project idea) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 602 Tm (EDUVIA is a student learning hub where visitors discover educational articles and) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 587 Tm (administrators organize the library by category. The experience is designed to feel calm,) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 572 Tm (clear, and welcoming across desktop and mobile layouts.) Tj ET
+BT /F2 13 Tf 0.078 0.169 0.29 rg 1 0 0 1 48 548 Tm (Technologies used) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 525 Tm (HTML5, custom CSS3, Bootstrap 5 and Bootstrap Icons via CDN, vanilla JavaScript, PHP 8.3,) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 510 Tm (MySQL-compatible MariaDB, PDO, and utf8mb4.) Tj ET
+BT /F2 13 Tf 0.078 0.169 0.29 rg 1 0 0 1 48 486 Tm (Main website features) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 463 Tm (- Responsive public homepage with live published resources, category labels, excerpts, and) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 448 Tm (article links.) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 433 Tm (- Full article pages, friendly not-found handling, and a professional About EDUVIA page.) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 418 Tm (- Admin dashboard with post/category totals and quick navigation.) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 403 Tm (- Category listing and validated category creation.) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 388 Tm (- Post creation with dynamic categories and Published/Draft status; post listing and) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 373 Tm (POST-only deletion.) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 358 Tm (- Prepared statements, HTML output escaping, input validation, and CSRF tokens on write) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 343 Tm (forms.) Tj ET
+q 0.90 0.92 0.95 rg 48 48 516 1 re f Q
+BT /F1 8 Tf 0.42 0.49 0.58 rg 1 0 0 1 48 31 Tm (EDUVIA | Project Report | November 2026) Tj ET
+BT /F1 8 Tf 0.42 0.49 0.58 rg 1 0 0 1 536 31 Tm (1) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Length 3215 >>
+stream
+q 0.078 0.169 0.29 rg 0 666 612 126 re f Q
+q 0.145 0.388 0.922 rg 0 658 612 8 re f Q
+BT /F2 27 Tf 1 1 1 rg 1 0 0 1 48 746 Tm (EDUVIA) Tj ET
+BT /F1 12 Tf 0.82 0.88 0.97 rg 1 0 0 1 48 718 Tm (Project report | Database and verification) Tj ET
+BT /F2 13 Tf 0.078 0.169 0.29 rg 1 0 0 1 48 625 Tm (Database structure) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 602 Tm (- Database: eduvia \(utf8mb4\).) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 587 Tm (- categories: id \(auto-increment primary key\), name \(VARCHAR 100\).) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 572 Tm (- posts: id \(primary key\), title \(VARCHAR 255\), content \(TEXT\), category_id, status) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 557 Tm (\(default published\).) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 542 Tm (- InnoDB foreign key posts.category_id -> categories.id; category deletion is restricted) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 527 Tm (while posts reference it.) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 512 Tm (- Seed data: three sample categories and four published learning articles.) Tj ET
+BT /F2 13 Tf 0.078 0.169 0.29 rg 1 0 0 1 48 488 Tm (Testing results) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 465 Tm (- PHP syntax checks passed for all project PHP files.) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 450 Tm (- database.sql imported twice successfully; seed counts remained stable and the existing) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 435 Tm (two categories/two posts were preserved.) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 420 Tm (- Local HTTP checks returned 200 for public pages, admin pages, and CSS/JavaScript assets.) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 405 Tm (- End-to-end checks passed for category creation, published and draft post creation,) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 390 Tm (homepage filtering, full article rendering, invalid/draft not-found behavior, and) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 375 Tm (CSRF-protected POST deletion.) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 360 Tm (- Temporary integration-test records were removed; no orphaned post/category references) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 345 Tm (remained.) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 330 Tm (- Responsive Bootstrap breakpoints and custom mobile CSS were reviewed. Automated browser) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 315 Tm (viewport/screenshot testing was unavailable in this session.) Tj ET
+BT /F2 13 Tf 0.078 0.169 0.29 rg 1 0 0 1 48 291 Tm (Local setup) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 268 Tm (Start Apache and MySQL in XAMPP, import database.sql through phpMyAdmin, then open the) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 253 Tm (project under http://localhost/. The admin area is intended for local development; it does) Tj ET
+BT /F1 9.5 Tf 0.20 0.27 0.36 rg 1 0 0 1 52 238 Tm (not include sign-in authentication.) Tj ET
+q 0.90 0.92 0.95 rg 48 48 516 1 re f Q
+BT /F1 8 Tf 0.42 0.49 0.58 rg 1 0 0 1 48 31 Tm (EDUVIA | Project Report | November 2026) Tj ET
+BT /F1 8 Tf 0.42 0.49 0.58 rg 1 0 0 1 536 31 Tm (2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000393 00000 n 
+0000000463 00000 n 
+0000000538 00000 n 
+0000002933 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6199
+%%EOF
